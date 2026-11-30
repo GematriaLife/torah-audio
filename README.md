@@ -8,7 +8,11 @@ Genesis is here now; the other books follow.
 - `chanted/<book>/<chapter>/<verse>.mp3`: the verse chanted with the Ashkenazic Torah trope.
 - `spoken/<book>/<chapter>/<verse>.mp3`: the verse read aloud in the Sephardic (modern Israeli) pronunciation.
 - `<voice>/<book>/<chapter>/t.json`: for each verse of the chapter, the time in seconds (from the start of
-  the clip) at which each word begins. A verse that has no clip in a voice is absent from that file
+  the clip) at which each word begins. Since 2026-11-30 these times come from a forced alignment of each
+  verse's letters to its sound by a speech model (Meta's Omnilingual ASR, 300M CTC), in both voices; for about
+  seventy chanted verses where the model was unsure, PocketTorah's own times are kept. A chanted clip often
+  opens with a second or more of silence before its first word: the first time in the list says where the
+  verse really begins. A verse that has no clip in a voice is absent from that file
   (chanted Genesis 28:4 is absent: the source recording ends before it).
 
 `gen` is Genesis.
@@ -21,11 +25,11 @@ and are shared under the same terms.
 
 1. **Chanted: PocketTorah**, by Russel Neiss and Rabbi Charlie Schwartz, made possible by the Jewish New Media
    Innovation Fund. Source: https://github.com/rneiss/PocketTorah. The audio files and their word timings were
-   released under a Creative Commons Attribution-ShareAlike licence. The chanted word times here are theirs.
+   released under a Creative Commons Attribution-ShareAlike licence. The clips are cut by their word timings.
 2. **Spoken: Rabbi Dan Be'eri**, "Tanakh audio recording by Rabbi Dan Be'eri, book by book".
    Source: https://archive.org/details/TanakhAudioRecordingByRabbiDanBeeri-BookByBook.
    Licence: Creative Commons Attribution-ShareAlike 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
-   That recording has no word timings; the spoken word times here are estimates made from each word's length.
+   That recording has no word timings of its own.
 
 ## Licence
 
