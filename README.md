@@ -1,7 +1,7 @@
 # Torah audio, verse by verse
 
 Short audio clips of the Torah, one per verse, used by the Listen button on [Gematria.Life](https://gematria.life).
-Genesis is here now; the other books follow.
+All five books are here (Genesis since 2026-11-27, the other four since 2026-11-30).
 
 ## What is here
 
@@ -10,12 +10,18 @@ Genesis is here now; the other books follow.
 - `<voice>/<book>/<chapter>/t.json`: for each verse of the chapter, the time in seconds (from the start of
   the clip) at which each word begins. Since 2026-11-30 these times come from a forced alignment of each
   verse's letters to its sound by a speech model (Meta's Omnilingual ASR, 300M CTC), in both voices; for about
-  seventy chanted verses where the model was unsure, PocketTorah's own times are kept. A chanted clip often
+  a hundred chanted verses where the model was unsure, PocketTorah's own times are kept. A chanted clip often
   opens with a second or more of silence before its first word: the first time in the list says where the
   verse really begins. A verse that has no clip in a voice is absent from that file
   (chanted Genesis 28:4 is absent: the source recording ends before it).
 
-`gen` is Genesis.
+`gen` is Genesis, `exo` Exodus, `lev` Leviticus, `num` Numbers, `deu` Deuteronomy.
+
+Two things to know. The verses are numbered as on Gematria.Life: Numbers 25 has 18 verses, and what some
+editions count as 25:19 is the opening of 26:1. And the Name is matched to its sound as it is read aloud
+(Adonai), so the times of the Name and of the word after it follow what is said, not the letters written.
+In three chanted readings (Exodus 1:1-17 and 28:31-43, Leviticus 11:1-32) PocketTorah's word count did not
+fit the text, so those verses were cut by aligning the whole reading to the text.
 
 ## Where the recordings come from
 
